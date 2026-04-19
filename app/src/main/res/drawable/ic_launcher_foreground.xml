@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Location pin icon -->
+    <path
+        android:fillColor="#4A90D9"
+        android:pathData="M54,24C44.06,24 36,32.06 36,42c0,11.25 18,30 18,30s18,-18.75 18,-30C72,32.06 63.94,24 54,24zM54,48c-3.31,0 -6,-2.69 -6,-6s2.69,-6 6,-6 6,2.69 6,6 -2.69,6 -6,6z" />
+    <!-- Circle around pin -->
+    <path
+        android:fillColor="#00C853"
+        android:strokeColor="#00C853"
+        android:strokeWidth="2"
+        android:pathData="M54,42m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

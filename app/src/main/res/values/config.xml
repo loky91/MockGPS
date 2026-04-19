@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Configuration -->
+    <string name="config_user_name">AdminUser</string>
+    <string name="config_full_name">MockGPS Admin</string>
+    <string name="config_password">SecretPassword123</string>
+    <integer name="config_max_mock_allowed">5</integer>
+</resources>
